@@ -1,0 +1,2 @@
+# webhook-signature-verification-json-manipulation
+This example demonstrates how to verify webhook signatures, focusing on preventing JSON manipulation, especially in scenarios involving proxies. It shows how to generate a signature from a canonical JSON payload and then verify it against the raw received body, including a timestamp check to prevent replay attacks. The example illustrates successfu
